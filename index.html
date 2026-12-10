@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Trading Method</title>
+<meta name="theme-color" content="#f4f6f9">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1020541597141347');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1020541597141347&ev=PageView&noscript=1"
+alt="">
+</noscript>
+
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body {
+    width:100%;
+    min-height:100%;
+    font-family:Arial,sans-serif;
+    background:#f1f4f8;
+}
+
+body {
+    min-height:100svh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:12px;
+}
+
+.wrapper {
+    width:100%;
+    max-width:430px;
+    background:#ffffff;
+    border:1px solid #e5eaf0;
+    border-radius:20px;
+    padding:22px 22px 16px;
+    text-align:center;
+    box-shadow:0 8px 30px rgba(0,0,0,0.08);
+}
+
+.top-tag {
+    display:inline-block;
+    background:#eaf8ef;
+    color:#16823c;
+    padding:7px 14px;
+    border-radius:30px;
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:.7px;
+}
+
+.logo {
+    display:block;
+    width:85px;
+    height:85px;
+    object-fit:cover;
+    border-radius:15px;
+    margin:14px auto;
+}
+
+h1 {
+    font-size:25px;
+    line-height:1.2;
+    color:#14243a;
+    font-weight:800;
+    margin-bottom:8px;
+}
+
+.highlight {
+    color:#1684d8;
+}
+
+.subheading {
+    color:#159447;
+    font-weight:700;
+    font-size:14px;
+    margin-bottom:7px;
+}
+
+.note {
+    color:#788493;
+    font-size:10px;
+    margin-bottom:15px;
+}
+
+.features {
+    text-align:left;
+    margin:12px 0;
+}
+
+.feature {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:#f7f9fc;
+    border:1px solid #edf0f4;
+    border-radius:9px;
+    padding:10px 11px;
+    margin-bottom:7px;
+    font-size:12px;
+    color:#29384b;
+    font-weight:600;
+}
+
+.feature-icon {
+    font-size:17px;
+}
+
+.btn {
+    display:block;
+    width:100%;
+    background:linear-gradient(45deg,#159447,#27bd61);
+    color:white;
+    text-decoration:none;
+    padding:15px 10px;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:800;
+    margin-top:14px;
+    box-shadow:0 5px 14px rgba(21,148,71,.22);
+}
+
+.telegram-note {
+    font-size:10px;
+    color:#758294;
+    margin-top:9px;
+}
+
+.trust {
+    font-size:10px;
+    color:#4b6179;
+    background:#f0f7ff;
+    border:1px solid #e1efff;
+    border-radius:9px;
+    padding:10px 5px;
+    line-height:1.7;
+    margin-top:12px;
+}
+
+.footer {
+    margin-top:13px;
+    padding-top:10px;
+    border-top:1px solid #edf0f3;
+    font-size:10px;
+    color:#84909e;
+    line-height:1.8;
+}
+
+.footer a {
+    color:#1684d8;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.disclaimer {
+    color:#9ba4ae;
+    font-size:9px;
+    line-height:1.5;
+    margin-top:8px;
+}
+
+/* Compact mobile screen */
+@media(max-width:380px) {
+    .wrapper {
+        padding:16px 15px 12px;
+    }
+
+    .logo {
+        width:70px;
+        height:70px;
+        margin:10px auto;
+    }
+
+    h1 {
+        font-size:22px;
+    }
+
+    .feature {
+        padding:8px 9px;
+        font-size:11px;
+        margin-bottom:5px;
+    }
+
+    .features {
+        margin:9px 0;
+    }
+
+    .btn {
+        padding:13px 8px;
+        font-size:14px;
+        margin-top:10px;
+    }
+
+    .trust {
+        margin-top:9px;
+        padding:7px;
+    }
+
+    .footer {
+        margin-top:9px;
+        padding-top:7px;
+    }
+}
+
+/* Short phone screens */
+@media(max-height:750px) {
+    body {
+        padding-top:6px;
+        padding-bottom:6px;
+    }
+
+    .wrapper {
+        padding-top:13px;
+        padding-bottom:10px;
+    }
+
+    .logo {
+        width:68px;
+        height:68px;
+        margin:9px auto;
+    }
+
+    h1 {
+        font-size:22px;
+    }
+
+    .note {
+        margin-bottom:10px;
+    }
+
+    .feature {
+        padding:8px 10px;
+        margin-bottom:5px;
+    }
+
+    .btn {
+        margin-top:9px;
+        padding:13px 8px;
+    }
+
+    .trust {
+        margin-top:8px;
+        padding:7px;
+    }
+
+    .footer {
+        margin-top:8px;
+        padding-top:6px;
+    }
+
+    .disclaimer {
+        margin-top:5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="top-tag">
+        🚀 WELCOME TO OUR TRADING COMMUNITY
+    </div>
+
+    <img
+        src="https://growwvix.pro/wp-content/uploads/2026/10/gtg-logoo.jpg"
+        class="logo"
+        alt="The Trading Method Logo"
+    >
+
+    <h1>
+        The <span class="highlight">Trading Method 📈</span>
+    </h1>
+
+    <p class="subheading">
+        Learn Smart. Trade With Discipline.
+    </p>
+
+    <p class="note">
+        Market Insights • Trading Education • Risk Awareness
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <span class="feature-icon">🚀</span>
+            Daily Forex Market Analysis
+        </div>
+
+        <div class="feature">
+            <span class="feature-icon">📊</span>
+            Trade Setups & Market Insights
+        </div>
+
+        <div class="feature">
+            <span class="feature-icon">📚</span>
+            Beginner to Advanced Education
+        </div>
+
+        <div class="feature">
+            <span class="feature-icon">🛡️</span>
+            Risk Management & Capital Protection
+        </div>
+
+        <div class="feature">
+            <span class="feature-icon">🎯</span>
+            100% Free Telegram Community
+        </div>
+
+    </div>
+
+    <a
+        href="https://t.me/+Rj-VbsUlHwpiZmI1"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn"
+        onclick="if(typeof fbq==='function'){fbq('track','Lead');}"
+    >
+        🚀 JOIN FREE TELEGRAM NOW
+    </a>
+
+    <p class="telegram-note">
+        ✓ FREE TO JOIN &nbsp; | &nbsp; ✓ INSTANT ACCESS
+    </p>
+
+    <div class="trust">
+        📈 Learn Market Structure &nbsp; • &nbsp;
+        📊 Understand Price Action<br>
+        🛡️ Develop Better Risk Management
+    </div>
+
+    <div class="footer">
+        <a href="https://forexmind.online/terms-conditions/" target="_blank">Terms & Conditions</a>
+        |
+        <a href="https://forexmind.online/privacy-policy/" target="_blank">Privacy Policy</a>
+        |
+        <a href="https://forexmind.online/disclaimer/" target="_blank">Disclaimer</a>
+    </div>
+
+    <div class="disclaimer">
+        Educational purposes only. No financial advice.
+        Forex trading involves risk and you may lose capital.
+        Not affiliated with or endorsed by Facebook or Meta.
+    </div>
+
+</div>
+
+</body>
+</html>
